@@ -1,0 +1,47 @@
+{
+  "name": "@bry-guy/pi-canonical-memory",
+  "version": "0.1.0",
+  "description": "Canonical markdown memory for pi: hot core.md, warm indexed topics, race-free inbox notes, and fail-closed consolidation.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": [
+    "pi-package",
+    "pi-extension",
+    "memory",
+    "canonical-memory"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bry-guy/pi-canonical-memory.git"
+  },
+  "homepage": "https://github.com/bry-guy/pi-canonical-memory#readme",
+  "bugs": {
+    "url": "https://github.com/bry-guy/pi-canonical-memory/issues"
+  },
+  "exports": {
+    ".": "./src/index.ts",
+    "./store": "./src/store.ts",
+    "./consolidate": "./src/consolidate.ts",
+    "./extension": "./src/extension.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "pi": {
+    "extensions": [
+      "./src/extension.ts"
+    ]
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*",
+    "typebox": "*"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.ts"
+  }
+}
