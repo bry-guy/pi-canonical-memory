@@ -19,12 +19,13 @@
     "url": "https://github.com/bry-guy/pi-canonical-memory/issues"
   },
   "exports": {
-    ".": "./src/index.ts",
-    "./store": "./src/store.ts",
-    "./consolidate": "./src/consolidate.ts",
+    ".": "./dist/index.js",
+    "./store": "./dist/store.js",
+    "./consolidate": "./dist/consolidate.js",
     "./extension": "./src/extension.ts"
   },
   "files": [
+    "dist",
     "src",
     "README.md",
     "LICENSE"
@@ -42,6 +43,8 @@
     "node": ">=22.18"
   },
   "scripts": {
-    "test": "node --test test/*.test.ts"
+    "build": "node scripts/build.mjs",
+    "prepack": "npm run build",
+    "test": "npm run build && node --test test/*.test.ts"
   }
 }
